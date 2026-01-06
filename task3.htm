@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #e8e8e9;
+        }
+
+        input {
+            height: 22px;
+            border-radius: 2px;
+            outline: none;
+            border: none;
+            box-shadow: 0 0 4px 0 rgb(42, 41, 41);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        button {
+            height: 22px;
+            text-align: right;
+            color: white;
+            background-color: #13bf00c4;
+            border: none;
+            border-radius: 2px;
+            cursor: pointer;
+            box-shadow: 0 0 4px 0 rgb(149, 142, 142);
+        }
+
+        .form {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 100px;
+        }
+
+        .card {
+            width: 300px;
+            height: 300px;
+            border-radius: 5px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 4px 0 rgb(149, 142, 142);
+        }
+
+        h3 {
+            font-size: 25px;
+            text-align: center;
+            padding-top: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .form {
+                flex-direction: column;
+            }
+
+            .form button {
+                width: 110px;
+                text-align: center;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="form">
+            <input type="text" placeholder="Adınızı Yazın" id="ad">
+            <input type="text" placeholder="Soyadınızı Yazın" id="soyad">
+            <input type="text" placeholder="İxtisasınızı Yazın" id="ixtisas">
+            <input type="number" placeholder="Qrupunuzu Yazın" id="qrup">
+            <button onclick="card()">Profilə Əlavə Et</button>
+        </div>
+
+        <div class="card">
+            <h3>Profil</h3>
+            <p id="info1">Ad:</p>
+            <p id="info2">Soyad:</p>
+            <p id="info3">İxtisas:</p>
+            <p id="info4">Qrup:</p>
+        </div>
+    </div>
+
+
+    <script>
+
+        let ad = document.getElementById('ad')
+        let soyad = document.getElementById('soyad')
+        let ixtisas = document.getElementById('ixtisas')
+        let qrup = document.getElementById('qrup')
+
+        function card() {
+            info1.innerHTML = `Ad: ${ad.value}`
+            info2.innerHTML = `Soyad: ${soyad.value}`
+            info3.innerHTML = `İxtisas: ${ixtisas.value}`
+            info4.innerHTML = `Qrup: ${qrup.value}`
+        }
+    </script>
+</body>
+
+</html>

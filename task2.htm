@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input {width: 80px; text-align: right;}
+    </style>
+</head>
+<body>
+    <input type="number" id="a">
+    <select id="op">
+        <option>+</option>
+        <option>-</option>
+        <option>*</option>
+        <option>/</option>
+    </select>
+    <input type="number" id="b">
+    <button onclick="hesabla()">OK</button>
+    <p id="netice"></p>
+    <script>
+            let a = document.getElementById('a')
+            let b = document.getElementById('b')
+            let op = document.getElementById('op')
+            let netice = document.getElementById('netice')
+        function hesabla() {
+            netice.innerHTML = eval(a.value + op.value + b.value)
+        }
+    </script>
+</body>
+</html>
